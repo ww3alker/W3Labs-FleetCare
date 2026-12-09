@@ -205,15 +205,4 @@ O FleetCare foi projetado sob a filosofia *Zero-Config* (configuração zero):
 
 ---
 
-## 🔧 Solução de Problemas Comuns (Troubleshooting)
-
-* **Erro ao abrir conexão: `[FireDAC][Phys][SQLite] ERROR: Library sqlite3.dll was not found`**
-  * *Solução:* Baixe a DLL oficial do SQLite (`sqlite3.dll`) correspondente à arquitetura que você compilou (32-bit ou 64-bit) e coloque-a na mesma pasta do `FleetCare.exe` (ou na pasta `C:\Windows\System32` / `SysWOW64`).
-* **O botão `Consultar FIPE` não preenche os dados ou retorna erro:**
-  * *Solução:* Verifique se o código digitado segue o padrão da Tabela FIPE (ex: `001004-9`) e se há conexão ativa com a internet para alcançar a **BrasilAPI**. Caso a API pública esteja temporariamente indisponível, você pode digitar Marca, Modelo e Ano manualmente e salvar normalmente (o Valor FIPE ficará como `R$ 0,00` até uma futura consulta).
-* **Aviso de arquivos `.dcu` desatualizados após mover pastas:**
-  * *Solução:* No Delphi 13, execute um **`Project` > `Clean`** seguido de **`Project` > `Build FleetCare`** (`Shift + F9`).
-
----
-
 Desenvolvido por **W3Labs** — *Todos os Direitos Reservados*
