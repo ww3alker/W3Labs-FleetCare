@@ -1,0 +1,48 @@
+# Manter explicitamente os arquivos principais do projeto Delphi
+!FleetCare.dpr
+!FleetCare.dproj
+
+# Binários e artefatos de compilação Delphi
+*.exe
+*.dll
+*.bpl
+*.dcp
+*.dcu
+*.obj
+*.o
+*.res
+*.map
+*.rsm
+*.tds
+*.drc
+*.stat
+Win32/
+Win64/
+Debug/
+Release/
+
+# Arquivos locais, temporários e de backup da IDE (RAD Studio / Delphi)
+*.dproj.local
+*.groupproj.local
+*.identcache
+*.otares
+*.deployproj
+*.tvsconfig
+*.skincfg
+*.~*
+*.bak
+__history/
+__recovery/
+
+# Banco de dados local (SQLite)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Arquivos temporários do sistema operacional
+Thumbs.db
+Desktop.ini
+.DS_Store

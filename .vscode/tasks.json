@@ -1,0 +1,71 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Delphi: Abrir na IDE para Compilar (F9)",
+            "type": "shell",
+            "command": "start \"\" \"C:\\Program Files (x86)\\Embarcadero\\Studio\\37.0\\bin\\bds.exe\" \"${workspaceFolder}\\FleetCare.dproj\"",
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "shell": {
+                    "executable": "cmd.exe",
+                    "args": [
+                        "/d",
+                        "/c"
+                    ]
+                }
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "reveal": "silent",
+                "panel": "shared"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Delphi: Executar FleetCare.exe (Debug)",
+            "type": "shell",
+            "command": "\"${workspaceFolder}\\Win32\\Debug\\FleetCare.exe\"",
+            "options": {
+                "cwd": "${workspaceFolder}\\Win32\\Debug",
+                "shell": {
+                    "executable": "cmd.exe",
+                    "args": [
+                        "/d",
+                        "/c"
+                    ]
+                }
+            },
+            "group": "test",
+            "presentation": {
+                "reveal": "silent",
+                "panel": "shared"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Delphi: Clean (Limpar compilação)",
+            "type": "shell",
+            "command": "if exist \"${workspaceFolder}\\Win32\" rmdir /s /q \"${workspaceFolder}\\Win32\"",
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "shell": {
+                    "executable": "cmd.exe",
+                    "args": [
+                        "/d",
+                        "/c"
+                    ]
+                }
+            },
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared",
+                "clear": true
+            },
+            "problemMatcher": []
+        }
+    ]
+}
